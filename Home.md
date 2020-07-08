@@ -7,8 +7,6 @@ Welcome to the xgboost_ref wiki!
 
 
 4. XGBoost also supports regularization parameters to penalize models as they become more complex and reduce them to simple (parsimonious) models.
-
-***
-gamma: controls whether a given node will split based on the expected reduction in loss after the split. A higher value leads to fewer splits. Supported only for tree-based learners.
-alpha: L1 regularization on leaf weights. A large value leads to more regularization.
-lambda: L2 regularization on leaf weights and is smoother than L1 regularization.
+* gamma: controls whether a given node will split based on the expected reduction in loss after the split. A higher value leads to fewer splits. Supported only for tree-based learners.
+* alpha: L1 regularization on leaf weights. A large value leads to more regularization.
+* lambda: L2 regularization on leaf weights and is smoother than L1 regularization.
