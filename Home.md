@@ -10,3 +10,5 @@ Welcome to the xgboost_ref wiki!
 * gamma: controls whether a given node will split based on the expected reduction in loss after the split. A higher value leads to fewer splits. Supported only for tree-based learners.
 * alpha: L1 regularization on leaf weights. A large value leads to more regularization.
 * lambda: L2 regularization on leaf weights and is smoother than L1 regularization.
+
+5. Set base learners, set the booster parameter to either gbtree (default),gblinear or dart.
